@@ -4,3 +4,7 @@ Welcome to the mysql wiki!
 ```sh
 select @@hostname
 ```
+# View all databases hosted
+```sh
+show databases
+```
