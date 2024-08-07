@@ -9,7 +9,8 @@ within the organization.
 
 ***
 
-Welcome to the mysql wiki!
+## Database Practical
+
 ###### check on which host database is hosted
 
 ```sh
