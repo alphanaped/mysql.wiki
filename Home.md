@@ -19,6 +19,8 @@ Data Modeling require clear communication among Database Designer, Programmer an
 You will also learn about the use of the entity relationship diagram (ERD) as a data-modeling
 tool
 
+The first step in designing a database, refers to the process of creating a specific data model(1 out of 6 Data Models) for a determined problem domain.
+
 ***
 
 ## Database Practical
