@@ -7,6 +7,15 @@ and end users see data in different ways.
 To avoid such failures,database designers must obtain a precise description of the data’s nature and many uses
 within the organization.
 
+Data Modeling require clear communication among Database Designer, Programmer and End User and eliminate communication gap. And define Entities, Relations, and Data transformations.
+
+1. hierarchical model
+2. network model
+3. relational model
+
+You will also learn about the use of the entity relationship diagram (ERD) as a data-modeling
+tool
+
 ***
 
 ## Database Practical
