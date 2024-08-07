@@ -12,6 +12,9 @@ Data Modeling require clear communication among Database Designer, Programmer an
 1. hierarchical model
 2. network model
 3. relational model
+4. object-oriented model
+5. object/relational model
+6. emerging NoSQL data model
 
 You will also learn about the use of the entity relationship diagram (ERD) as a data-modeling
 tool
